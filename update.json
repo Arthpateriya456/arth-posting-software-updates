@@ -1,5 +1,5 @@
 {
-  "version": "1.7.2",
-  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-posting-software-updates/main/arth-update-v1.7.2.zip",
-  "notes": "ID login fix 2: login ke baad profile page par atakne par judne wali Continue screen apne aap dobara khulegi."
+  "version": "1.7.3",
+  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-posting-software-updates/main/arth-update-v1.7.3.zip",
+  "notes": "ID login fix 3: login window profile par atke to har 3 second mein judne wali Continue screen apne aap dobara khulegi."
 }
