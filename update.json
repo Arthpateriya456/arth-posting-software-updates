@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
-  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-posting-software-updates/main/arth-update-v1.6.zip",
-  "notes": "Naya Main Dashboard aur bina logout kiye jitni chaaho Facebook IDs jodne ka system aa gaya hai. Har ID ke liye alag surakshit login window khulegi."
+  "version": "1.6.1",
+  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-posting-software-updates/main/arth-update-v1.6.1.zip",
+  "notes": "ID login fix: login window ab Facebook ko normal Chrome jaisi dikhegi, login fail ho to wajah saaf dikhegi, aur ID judte hi list aur Dashboard apne aap refresh honge."
 }
