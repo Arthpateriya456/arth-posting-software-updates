@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
-  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-posting-software-updates/main/arth-update-v1.7.zip",
-  "notes": "Advanced Multi-Account system: Add/Connect Another Account bina logout, account cards with status, Page category aur Ready for Publishing, bulk select/sync/disconnect, Dashboard mein disconnected, reauthorization aur Pages ready cards."
+  "version": "1.7.1",
+  "url": "https://raw.githubusercontent.com/Arthpateriya456/arth-posting-software-updates/main/arth-update-v1.7.1.zip",
+  "notes": "ID login fix: login ke baad window profile par atakti thi, ab judne wali Continue screen apne aap dobara khulegi aur ID judte hi window band hogi."
 }
